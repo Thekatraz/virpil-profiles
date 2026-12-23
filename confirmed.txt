@@ -1,0 +1,2 @@
+# Profiles that a second owner has checked, one per line, as Folder/id
+# Example: Control-Panel-3/0123456789ab
