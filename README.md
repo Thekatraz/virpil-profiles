@@ -1,6 +1,6 @@
 # VIRPIL device profiles
 
-Which signal each control on a VIRPIL device sends, taught by people who own one. Made and read by the Teach my device app.
+Which signal each control on a VIRPIL device sends, taught by people who own one. Made and read by the Flight Desk app.
 
 Not made or endorsed by VIRPIL.
 
