@@ -1,4 +1,10 @@
-# VIRPIL device profiles
+# Flight Desk and VIRPIL device profiles
+
+**Flight Desk** is a free Windows app that shows what your VIRPIL controls do in Star Citizen, on pictures of your own devices, and lets you change it. It is a test version. **[Get the newest version here](https://github.com/Thekatraz/virpil-profiles/releases)**: the one at the top of the list. Read `READ ME FIRST.txt` in the download before you start. Not made or endorsed by VIRPIL or Cloud Imperium.
+
+This page also holds the device profiles that owners share with each other.
+
+## VIRPIL device profiles
 
 Which signal each control on a VIRPIL device sends, taught by people who own one. Made and read by the Flight Desk app.
 
